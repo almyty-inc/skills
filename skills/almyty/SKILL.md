@@ -1,7 +1,7 @@
 ---
 name: almyty
 description: Use almyty from the terminal. Log in, list and run almyty agents, follow and inspect their runs, chat with an agent, install a gateway's API tools as skills into coding agents, and connect almyty gateways to an MCP client. Use when the user mentions almyty, an almyty agent, gateway, skill or org/gateway reference, or wants to call their company's APIs through almyty.
-license: MIT
+license: MIT-0
 compatibility: Requires Node.js with npx and network access to the almyty API (https://api.almyty.com by default, or a self-hosted instance). Logging in opens a browser once.
 metadata:
   author: almyty-inc
