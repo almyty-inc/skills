@@ -34,4 +34,4 @@ npx @almyty/skills install <org>/<gateway>
 
 ## License
 
-MIT
+MIT-0 (MIT No Attribution)
