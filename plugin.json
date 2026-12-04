@@ -1,0 +1,46 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "almyty",
+  "version": "0.1.0",
+  "description": "Use your almyty agents from a coding session: run a job, follow its progress, inspect the result and connect your tools.",
+  "author": {
+    "name": "Almyty Inc.",
+    "url": "https://almyty.com"
+  },
+  "homepage": "https://almyty.com",
+  "repository": "https://github.com/almyty-inc/skills",
+  "license": "MIT-0",
+  "keywords": [
+    "ai-agents",
+    "agent-skills",
+    "almyty"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Almyty for coding agents",
+        "shortDescription": "Use your almyty agents",
+        "longDescription": "Bring your almyty agents into a coding session. List the agents you already have, run one, follow its progress and inspect the result. Install tools from your gateways as skills, or connect an MCP client. Requires terminal access, Node.js and an almyty account. This package uses the published almyty CLIs; it does not include a shared remote connector for ordinary web chat.",
+        "developerName": "Almyty Inc.",
+        "category": "Developer Tools",
+        "capabilities": [
+          "List and run existing almyty agents",
+          "Follow and inspect agent runs",
+          "Install gateway tools as skills",
+          "Connect almyty to an MCP client"
+        ],
+        "websiteURL": "https://almyty.com",
+        "supportURL": "https://almyty.com/support",
+        "privacyPolicyURL": "https://almyty.com/privacy",
+        "termsOfServiceURL": "https://almyty.com/terms",
+        "defaultPrompt": [
+          "Show me my almyty agents and help me choose one to run.",
+          "Inspect my last almyty agent run."
+        ],
+        "brandColor": "#1769E0",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

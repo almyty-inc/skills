@@ -1,0 +1,12 @@
+{
+  "name": "almyty-inc",
+  "metadata": { "description": "Skills for working with almyty agents from Claude Code." },
+  "owner": { "name": "Almyty Inc.", "url": "https://almyty.com" },
+  "plugins": [
+    {
+      "name": "almyty",
+      "source": "./",
+      "description": "Use your almyty agents from Claude Code."
+    }
+  ]
+}
