@@ -26,6 +26,14 @@ To install the tools of your own almyty gateways as skills, use [`@almyty/skills
 npx @almyty/skills install <org>/<gateway>
 ```
 
+## Plugin package
+
+This repository also packages the skill for coding agents, with a Claude manifest and a portable Agent Plugins manifest. The skill needs a terminal with Node.js, network access and browser login. It can list and run existing almyty agents, follow their runs and install gateway tools as skills. Package commands are pinned to almyty CLI version 1.5.18.
+
+This package does not provide a shared remote MCP connector for ordinary web chat. A ChatGPT or Claude directory connection with browser signup, organization selection and return to chat is a separate release requirement. No public directory approval is claimed.
+
+Commands fetch the named packages from npm and contact the almyty API, or a self-hosted API the user selects. Login opens the user's browser and stores credentials locally; the skill never asks for a token in chat. Running an agent can call its configured models and tools and incur their normal costs. Installing gateway skills writes files only to the selected agent directory. No hooks or background processes run on plugin installation.
+
 ## Links
 
 - Documentation: https://docs.almyty.com
