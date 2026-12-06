@@ -21,6 +21,7 @@ In Claude Code, as a plugin from this repository's marketplace:
 ```
 /plugin install almyty --marketplace almyty-inc/skills
 ```
+
 Or copy `skills/almyty/` into your agent's skills directory, for example `.claude/skills/` or `.agents/skills/`.
 
 The skill uses the almyty CLIs from npm (`@almyty/auth`, `@almyty/agents`, `@almyty/chat`, `@almyty/skills`, `@almyty/mcp-server`). They need Node.js and an almyty account; `npx @almyty/auth login` signs in once for all of them.
