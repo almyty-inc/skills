@@ -1,0 +1,12 @@
+{
+  "name": "almyty",
+  "description": "Build your team's AI assistant with the models and tools you choose, then use it in Slack, web chat or your application.",
+  "author": {
+    "name": "almyty",
+    "url": "https://almyty.com"
+  },
+  "homepage": "https://docs.almyty.com",
+  "repository": "https://github.com/almyty-inc/skills",
+  "license": "MIT-0",
+  "keywords": ["almyty", "agents", "mcp", "skills"]
+}
